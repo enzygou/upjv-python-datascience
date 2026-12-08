@@ -19,6 +19,8 @@ Python & Data Science réalisés sur Google Colab.
 | TD04 | [td04_enonce.ipynb](td04_enonce.ipynb) | ✅ |
 | TD05 | [td05_enonce.ipynb](td05_enonce.ipynb) | ✅ |
 | TD06 | [td06_enonce.ipynb](td06_enonce.ipynb) | ✅ |
+| TD07 | [td07_enonce.ipynb](td07_enonce.ipynb) | ✅ |
+| TD08 | [td08_enonce.ipynb](td08_enonce.ipynb) | ✅ |
 
 ## Crédits
 
